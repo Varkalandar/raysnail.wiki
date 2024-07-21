@@ -21,3 +21,19 @@ The sample dragon, loaded as triangle mesh from an *.obj file.
 Rendered with the raysnail 0.1.1, using 122 samples per pixel.
 
 ![sample_dragon](https://github.com/user-attachments/assets/f1ec2f4a-ce8c-4879-a16b-459b3faff654)
+
+## CSG intersection test
+
+The raysnail 0.1.2 got a fist CSG operation, the intersection of two objects. Demonstrated here wiht the intersection of sphere and a cube.
+
+Rendered with the raysnail 0.1.2, using 64 samples per pixel.
+
+![csg_intersection](https://github.com/user-attachments/assets/a6f8bbb3-f9e6-4224-9787-1d2350091dba)
+
+## Quadric rendering test
+
+One ring, erm, one formula to rule them all! Quadrics can create planes, sphere, cones, cylinders, saddle shapes and some more. While eachg of these can be calculated more efficiently with specially tailored code, I'm happy to be able to offer a whole set of shapes with one new object type, the quadric surface. Here a quadric cone as example.
+
+Rendered with the raysnail 0.1.2, using 64 samples per pixel.
+
+![quadric_cone](https://github.com/user-attachments/assets/d8729b63-1cc0-46a6-bcd1-83047022175b)
