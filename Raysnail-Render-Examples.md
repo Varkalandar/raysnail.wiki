@@ -45,3 +45,5 @@ Support for PovRay SDL is still very limited but a few basic features like boxes
 Rendered with the raysnail 0.1.2, using 122 samples per pixel.
 
 ![sdl_sample_scene](https://github.com/user-attachments/assets/9f71c44f-4ace-4cfe-9995-5bac344a0b52)
+
+The SDL file used to create this scene: https://github.com/Varkalandar/raysnail/blob/e34a42adcdcc4f299d517f04938d33e91d93d766/sdl/example.sdl
