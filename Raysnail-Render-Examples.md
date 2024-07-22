@@ -37,3 +37,11 @@ One ring, erm, one formula to rule them all! Quadrics can create planes, sphere,
 Rendered with the raysnail 0.1.2, using 64 samples per pixel.
 
 ![quadric_cone](https://github.com/user-attachments/assets/d8729b63-1cc0-46a6-bcd1-83047022175b)
+
+## PovRay SDL parsing example
+
+Support for PovRay SDL is still very limited but a few basic features like boxes and sphere, also simple pigments, already work.
+
+Rendered with the raysnail 0.1.2, using 122 samples per pixel.
+
+![sdl_sample_scene](https://github.com/user-attachments/assets/9f71c44f-4ace-4cfe-9995-5bac344a0b52)
