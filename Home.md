@@ -22,6 +22,10 @@ I want to implement at least partial support for the [PovRay] scene definition l
 
 As a fan of 3D fractals I'd like to implement some fractal rendering code. At the moment there is a crude implmentation of the mandelbulb, which renders only very low quality, but it can serve as a proof of concept that iut is possible to use the raysnail code to render 3D fractals. Maybe it requires a different frontend though.
 
+### Support for CSG operations
+
+CSG (constructive solid geometry) means to create new shapes from calculating the union, intersection and difference of existing objects. E.g. subtracting a cylinder from a sphere is like drilling a hole through it. From version 0.1.3, the raysnail supports intersections and differences of two objects each, and implicitely unions of objects. An explicit union statement to manipulate groups of objects as one will be added too.
+
 ## Render Examples
 
 [https://github.com/Varkalandar/raysnail/wiki/Raysnail-Render-Examples](https://github.com/Varkalandar/raysnail/wiki/Raysnail-Render-Examples)
