@@ -24,7 +24,7 @@ Rendered with the raysnail 0.1.1, using 122 samples per pixel.
 
 ## CSG intersection test
 
-The raysnail 0.1.2 got a fist CSG operation, the intersection of two objects. Demonstrated here wiht the intersection of sphere and a cube.
+The raysnail 0.1.2 got a fist CSG operation, the intersection of two objects. Here, the intersection of sphere and a cube.
 
 Rendered with the raysnail 0.1.2, using 64 samples per pixel.
 
