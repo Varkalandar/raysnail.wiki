@@ -47,3 +47,14 @@ Rendered with the raysnail 0.1.2, using 122 samples per pixel.
 ![sdl_sample_scene](https://github.com/user-attachments/assets/9f71c44f-4ace-4cfe-9995-5bac344a0b52)
 
 The SDL file used to create this scene: https://github.com/Varkalandar/raysnail/blob/e34a42adcdcc4f299d517f04938d33e91d93d766/sdl/example.sdl
+
+## CSG intersections and differences
+
+The raysnail 0.1.3 can calculate and display the volumes of object intersections and differences, and apply translations and rotatation to all object types, including CSG objects.
+
+Rendered with the raysnail 0.1.3, using 257 samples per pixel.
+ 
+![csg_sample_scene](https://github.com/user-attachments/assets/f8705149-593e-4c8b-b6eb-ddc0fd4dc77b)
+
+The SDL file used to create this scene: 
+https://github.com/Varkalandar/raysnail/blob/d612db2f9e8fb5257baa6f0ff2ce61a974c1bf6b/sdl/csg.sdl
