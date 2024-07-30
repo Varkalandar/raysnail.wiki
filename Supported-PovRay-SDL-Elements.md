@@ -58,6 +58,7 @@ The quadric object is defined by the formula A x2 + B y2 + C z2 + D xy + E xz + 
 A quadric can show as sphere, cone, cylinder, paraboloid, hyperbolid and some more shapes. Until the raysnail supports these primitivs fully, the quadric can be used as a replacement.
 
 I.e. this creates a cone along the y axis. To limit the cone to a certain length, put into an intersection with a box.
+
 ```
 quadric {
 		<1.0, -1.0, 1.0>, <0, 0, 0>, <0, 0, 0>, 0
@@ -69,7 +70,26 @@ For more details, please see the PovRay docs: https://www.povray.org/documentati
 
 ## CSG
 
+The raysnail 0.1.3 only supports CSG operations with two objects each. Full support of PovRay style CSG operation with any number of participating objects is planned. Support for textures on CSG elements is missing currently, the raysnail will show the textures of the objects themselves instead.
+
 ### Intersection
+
+An intersection of a quadric cone along the y axis and a unit box. The cone will be limited to -1/+1 and the caps will show the box texture instead of the cone.
+
+```
+intersection {
+	quadric {
+		<1.0, -1.0, 1.0>, <0, 0, 0>, <0, 0, 0>, 0
+		texture { pigment { color rgb <0.7, 0.8, 0.5> } }
+	}
+	box {
+		<-1, -1, -1>,
+		<1, 1, 1>
+		texture { pigment { color rgb <0.7, 0.4, 0.2> } }
+	}
+	translate <-1, 0, 2>
+}
+```
 
 ### Difference
 
