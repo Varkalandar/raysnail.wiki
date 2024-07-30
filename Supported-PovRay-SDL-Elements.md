@@ -25,9 +25,28 @@ light {
 
 ## Objects
 
+PovRay has a huge set of object types. The rtaysnail 0.1.3 only supports a few of them, but the quadric object can emulate cylinders and cones, see https://github.com/Varkalandar/raysnail/blob/master/sdl/quadric.sdl
+
 ### Sphere
 
+The first parameter is the location of the sphere, followed by a comma and the radius. Optionally a texture block and object transforms may follow.
+
+```
+sphere {
+	<0, 1, 1>, 0.7
+}
+```
+
 ### Box
+
+The first two parameters are vectors which  define two opposing corners of the box. They must be separated by a comma. Optionally a texture block and object transforms may follow.
+
+```
+box {
+	<-2, -1, -4>,
+	<2, -0.75, -3.5>
+}
+```
 
 ### Quadric
 
