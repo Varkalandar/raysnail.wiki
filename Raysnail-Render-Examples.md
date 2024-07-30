@@ -30,14 +30,6 @@ Rendered with the raysnail 0.1.2, using 64 samples per pixel.
 
 ![csg_intersection](https://github.com/user-attachments/assets/a6f8bbb3-f9e6-4224-9787-1d2350091dba)
 
-## Quadric rendering test
-
-One ring, erm, one formula to rule them all! Quadrics can create planes, sphere, cones, cylinders, saddle shapes and some more. While eachg of these can be calculated more efficiently with specially tailored code, I'm happy to be able to offer a whole set of shapes with one new object type, the quadric surface. Here a quadric cone as example.
-
-Rendered with the raysnail 0.1.2, using 64 samples per pixel.
-
-![quadric_cone](https://github.com/user-attachments/assets/d8729b63-1cc0-46a6-bcd1-83047022175b)
-
 ## PovRay SDL parsing example
 
 Support for PovRay SDL is still very limited but a few basic features like boxes and sphere, also simple pigments, already work.
@@ -58,3 +50,14 @@ Rendered with the raysnail 0.1.3, using 257 samples per pixel.
 
 The SDL file used to create this scene: 
 https://github.com/Varkalandar/raysnail/blob/d612db2f9e8fb5257baa6f0ff2ce61a974c1bf6b/sdl/csg.sdl
+
+## SDL Quadric rendering test
+
+One ring, erm, one formula to rule them all! Quadrics can create planes, sphere, cones, cylinders, saddle shapes and some more. While eachg of these can be calculated more efficiently with specially tailored code, I'm happy to be able to offer a whole set of shapes with one new object type, the quadric surface. Here a quadric cone as example.
+
+Rendered with the raysnail 0.1.3, using 257 samples per pixel.
+
+![sdl_quadrics](https://github.com/user-attachments/assets/cac220bd-3b68-492d-93ce-3f6e6f21d414)
+
+The SDL file used to create this scene: 
+https://github.com/Varkalandar/raysnail/blob/6735a68518927e5543a2c069588a444ba8fbc6ca/sdl/quadric.sdl
