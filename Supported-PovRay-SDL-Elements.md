@@ -1,0 +1,11 @@
+##Lights
+##Objects
+###Sphere
+###Box
+###Quadric
+##CSG
+###Intersection
+###Difference
+##Texture
+###Pigments
+###Finish
