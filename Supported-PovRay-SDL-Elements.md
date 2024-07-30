@@ -149,10 +149,33 @@ pigment {
 
 ### Finish
 
+```
+finish {
+        phong 0.2
+        phong_size 100
+        reflection 0.1
+}
+```
+
 ## Transformations
 
 ### Scale
 
+```
+scale <2, 3, 1>
+```
+
+
 ### Translation
 
+```
+translate <1, 0, 0>
+```
+
 ### Rotation
+
+Rotation angles are given in degrees.
+
+```
+rotate <0, 90, 0>
+```
