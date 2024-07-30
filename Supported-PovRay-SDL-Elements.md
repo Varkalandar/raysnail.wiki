@@ -61,8 +61,8 @@ I.e. this creates a cone along the y axis. To limit the cone to a certain length
 
 ```
 quadric {
-		<1.0, -1.0, 1.0>, <0, 0, 0>, <0, 0, 0>, 0
-	}
+	<1.0, -1.0, 1.0>, <0, 0, 0>, <0, 0, 0>, 0
+}
 ```
 
 Optional texture blocks and object transformations are supported.
@@ -93,9 +93,59 @@ intersection {
 
 ### Difference
 
+A difference of a sphere with a box to create a hemisphere
+
+```
+difference {
+	box {
+		<-1, -1, -1>,
+		<1, 0, 1>
+
+		texture {
+			pigment { color rgb <0.01, 0.15, 0.3> }
+			finish { reflection 0.2 }
+		}
+	}
+
+	sphere {
+		<0, 0.1, 0>, 0.9
+
+		texture {
+			pigment { color rgb <0.8, 0.8, 0.8> }
+		}
+	}
+
+	rotate <0, 5, 0>
+}
+```
+
 ## Texture
 
+Support for textures is very limited in the raysnail 0.1.3. Plain colored pigments are supported and the checker pattern with two colors. Surface normal modifications are not supported yet. Finishes only may contain phong highlights and a simple reflection statement.
+
+```
+texture { 
+        pigment { 
+                color rgb <0.7, 0.8, 0.5> 
+        } 
+        finish {
+                phong 0.2
+                phong_size 100
+                reflection 0.1
+        }
+}
+```
+
+
 ### Pigments
+
+```
+pigment {
+	checker
+	color rgb <0.3, 0.3, 0.3>,
+	color rgb <0.01, 0.01, 0.01>
+}
+```
 
 ### Finish
 
