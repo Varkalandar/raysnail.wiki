@@ -18,6 +18,8 @@ There is a very crude implementation of a preview window right now in the exampl
 
 I want to implement at least partial support for the [PovRay] scene definition language (SDL). Sadly, PovRay's material definitions are very different from the materials in the Raysnail, and it might be hard or even impossible to emulate PovRay materials properly, past trivial examples. At the time of writing this, I've implemented a very rudimentary SDL parser which can read PovRay camera and sphere definitions (see sdl/example.sdl). I want to expand this for more geometry and material definitons, but likely it will only support a subset of the PovRay SDL features.
 
+See also: [Supported PovRay SDL Elements](https://github.com/Varkalandar/raysnail/wiki/Supported-PovRay-SDL-Elements)
+
 ### 3D Fractal rendering capabilities
 
 As a fan of 3D fractals I'd like to implement some fractal rendering code. At the moment there is a crude implmentation of the mandelbulb, which renders only very low quality, but it can serve as a proof of concept that iut is possible to use the raysnail code to render 3D fractals. Maybe it requires a different frontend though.
