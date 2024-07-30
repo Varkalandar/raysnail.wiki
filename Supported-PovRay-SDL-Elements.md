@@ -37,6 +37,8 @@ sphere {
 }
 ```
 
+For more details, please see the PovRay docs: https://www.povray.org/documentation/3.7.0/r3_4.html#r3_4_5_1_12
+
 ### Box
 
 The first two parameters are vectors which  define two opposing corners of the box. They must be separated by a comma. Optionally a texture block and object transforms may follow.
@@ -48,7 +50,22 @@ box {
 }
 ```
 
+For more details, please see the PovRay docs: https://www.povray.org/documentation/3.7.0/r3_4.html#r3_4_5_1_2
+
 ### Quadric
+
+The quadric object is defined by the formula A x2 + B y2 + C z2 + D xy + E xz + F yz + G x + H y + I z + J = 0
+A quadric can show as sphere, cone, cylinder, paraboloid, hyperbolid and some more shapes. Until the raysnail supports these primitivs fully, the quadric can be used as a replacement.
+
+I.e. this creates a cone along the y axis. To limit the cone to a certain length, put into an intersection with a box.
+```
+quadric {
+		<1.0, -1.0, 1.0>, <0, 0, 0>, <0, 0, 0>, 0
+	}
+```
+
+Optional texture blocks and object transformations are supported.
+For more details, please see the PovRay docs: https://www.povray.org/documentation/3.7.0/r3_4.html#r3_4_5_3_6
 
 ## CSG
 
