@@ -64,7 +64,7 @@ https://github.com/Varkalandar/raysnail/blob/6735a68518927e5543a2c069588a444ba8f
 
 ## SDL declare directives and while loops
 
-Since version 0.1.5, the raysnail support SDL declare directives for objects, also float and vector values. Only the while loop is supported currently, but it can be used to place objects in calculated patterns, like the fanblades in this example.
+Since version 0.1.5, the raysnail support SDL declare directives for objects, also float and vector values. Only the while loop is supported currently, but it can be used to place objects in calculated patterns, like the fan blades in this example.
 
 Rendered with the raysnail 0.1.5, using 257 samples per pixel.
 
