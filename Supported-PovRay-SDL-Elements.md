@@ -179,3 +179,45 @@ Rotation angles are given in degrees.
 ```
 rotate <0, 90, 0>
 ```
+## Directives
+
+### #declare
+
+Since version 0.1.5 the #declare directive is supported for scene objects, float and vector values. It's not yet possible to declare other SDL elements like textures or pigments.
+
+#### Declaring a float value
+```
+#declare n = 0;
+```
+
+#### Declaring a scene object
+
+```
+#declare LEMON_CYLINDER =
+intersection {
+	intersection {
+		quadric {
+			<1.0, 0, 1.0>, <0, 0, 0>, <0, 0, 0>, -1.0
+			translate <0, 0, -0.85>
+		}
+		quadric {
+			<1.0, 0, 1.0>, <0, 0, 0>, <0, 0, 0>, -1.0
+			translate <0, 0, 0.85>
+		}
+	}
+	box {
+		<-0.6, 0, -0.6>
+		<0.6, 5.5, 0.6>
+	}
+
+	texture {
+		pigment { 
+			color rgb <0.6, 0.5, 0.4> 
+		}
+		finish {
+			reflection 0.5
+		}
+	}
+}
+```
+
